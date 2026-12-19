@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="open-to-work.png" height="30" alt="Open to work" title="Open to research, UX research and AI evaluation roles">
-  <img src="building.png" height="30" alt="Currently building: RAIYU case study" title="What I'm working on right now">
+  <a href="https://github.com/reiasigrist/aly-agent"><img src="building.png" height="30" alt="Currently building: Aly agent" title="What I'm working on right now: Aly"></a>
   <img src="location.png" height="30" alt="Swansea, Wales, UK time" title="Based in Swansea, Wales"><br>
   <img src="https://komarev.com/ghpvc/?username=reiasigrist&color=3B3352&style=flat-square&label=profile+views" alt="Profile views" title="Profile views">
 </p>
@@ -32,7 +32,7 @@ Psychology researcher working where people and AI meet. I study how people exper
 
 **Languages** &nbsp;
 <img src="english.png" height="28" alt="English: native" title="English: native">
-<img src="welsh.png" height="28" alt="Welsh: learning" title="Welsh (Cymraeg): learning">
+<a href="https://www.duolingo.com/profile/ReiaSigris"><img src="welsh.png" height="28" alt="Welsh: learning" title="Welsh (Cymraeg): learning on Duolingo"></a>
 
 <br clear="right">
 
