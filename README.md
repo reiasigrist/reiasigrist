@@ -28,7 +28,7 @@ Psychology researcher working where people and AI meet. I study how people exper
 ❖ **Background** &nbsp; Nearly 10 years in frontline care before moving into research<br>
 ⟡ **Focus** &nbsp; Human and AI interaction, wellbeing, AI evaluation<br>
 ◌ **Learning** &nbsp; Python, AI evaluation, Welsh<br>
-✧ **Fun fact** &nbsp; [add yours here]
+✧ **Fun fact** &nbsp; Hit 120 Mining in RuneScape 3, now grinding for max XP (200m)
 
 <img src="language%20card.png" width="440" alt="Languages: English native, Welsh learning on Duolingo as @ReiaSigris" title="Scan in the Duolingo app to follow my Welsh">
 
