@@ -31,8 +31,8 @@ Psychology researcher working where people and AI meet. I study how people exper
 ✧ **Fun fact** &nbsp; [add yours here]
 
 **Languages** &nbsp;
-<img src="english.png" height="28" alt="English: native" title="English: native">
-<a href="https://www.duolingo.com/profile/ReiaSigris"><img src="welsh.png" height="28" alt="Welsh: learning" title="Welsh (Cymraeg): learning on Duolingo"></a>
+<img src="english.png" height="28" align="absmiddle" alt="English: native" title="English: native">
+<img src="welsh.png" height="28" align="absmiddle" alt="Welsh: learning" title="Welsh (Cymraeg): learning">
 
 <br clear="right">
 
