@@ -31,7 +31,7 @@ Psychology researcher working where people and AI meet. I study how people exper
 ✧ **Fun fact** &nbsp; [add yours here]
 
 **Languages** &nbsp;
-<img src="languages-card.png" width="440" alt="Languages: English native, Welsh learning on Duolingo as @ReiaSigris" title="Scan in the Duolingo app to follow my Welsh">
+<img src="languages-card.png" width="440" alt="Languages: English native, Welsh learning on Duolingo as @ReiaSigris" title="Scan in the Duolingo app to follow my Welsh"> 
 
 <br clear="right">
 
