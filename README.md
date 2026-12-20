@@ -30,7 +30,8 @@ Psychology researcher working where people and AI meet. I study how people exper
 ◌ **Learning** &nbsp; Python, AI evaluation, Welsh<br>
 ✧ **Fun fact** &nbsp; Hit 120 Mining in RuneScape 3, now grinding for max XP (200m)
 
-<img src="language%20card.png" width="440" alt="Languages: English native, Welsh learning on Duolingo as @ReiaSigris" title="Scan in the Duolingo app to follow my Welsh">
+<img src="language%20card.png" width="300" alt="Languages: English native, Welsh learning on Duolingo as @ReiaSigris" title="Scan in the Duolingo app to follow my Welsh">
+
 
 <br clear="right">
 
